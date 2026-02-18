@@ -1,0 +1,22 @@
+[
+  {
+    "name": "fastlanewebsite",
+    "hostName": "*",
+    "language": "en"
+  },
+  {
+    "name": "universityhealth",
+    "hostName": "*",
+    "language": "en"
+  },
+  {
+    "name": "global",
+    "hostName": "*",
+    "language": "en"
+  },
+  {
+    "name": "fastlanewebsite",
+    "hostName": "*",
+    "language": "en"
+  }
+]
